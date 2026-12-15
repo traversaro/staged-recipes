@@ -1,0 +1,1649 @@
+{
+  "release": "v1.1.4",
+  "flutter": "3.47.9",
+  "lockfile": "https://github.com/flet-dev/flet/blob/v1.1.4/client/pubspec.lock",
+  "hosted": [
+    {
+      "name": "android_file_picker",
+      "version": "2.1.1",
+      "url": "https://pub.dev/api/archives/android_file_picker-2.1.1.tar.gz",
+      "sha256": "e94229cc41c4bb5fb6a2254146340a8b650664c99b5c93b9001f66c3375d0060"
+    },
+    {
+      "name": "archive",
+      "version": "4.2.0",
+      "url": "https://pub.dev/api/archives/archive-4.2.0.tar.gz",
+      "sha256": "ace891da0862b0e4cabbb064ee3fd87b2728b898949fdb366d83fe98342c9f19"
+    },
+    {
+      "name": "args",
+      "version": "2.7.0",
+      "url": "https://pub.dev/api/archives/args-2.7.0.tar.gz",
+      "sha256": "d0481093c50b1da8910eb0bb301626d4d8eb7284aa739614d2b394ee09e3ea04"
+    },
+    {
+      "name": "async",
+      "version": "2.13.1",
+      "url": "https://pub.dev/api/archives/async-2.13.1.tar.gz",
+      "sha256": "e2eb0491ba5ddb6177742d2da23904574082139b07c1e33b8503b9f46f3e1a37"
+    },
+    {
+      "name": "audioplayers",
+      "version": "6.8.1",
+      "url": "https://pub.dev/api/archives/audioplayers-6.8.1.tar.gz",
+      "sha256": "\"2ba4bb2944baacbdd5372ff8254a8e7feb8c10d7739545e392f5605a8f618745\""
+    },
+    {
+      "name": "audioplayers_android",
+      "version": "5.3.0",
+      "url": "https://pub.dev/api/archives/audioplayers_android-5.3.0.tar.gz",
+      "sha256": "f5ff5b15620fbab8cb0849e9636c48e2b96c3f0f71723bbbe2ad3c761b205f05"
+    },
+    {
+      "name": "audioplayers_darwin",
+      "version": "6.5.0",
+      "url": "https://pub.dev/api/archives/audioplayers_darwin-6.5.0.tar.gz",
+      "sha256": "\"1ca553add991384ecf421b9569da850f3ab2472ffb83f6970b0416365abc51be\""
+    },
+    {
+      "name": "audioplayers_linux",
+      "version": "4.3.0",
+      "url": "https://pub.dev/api/archives/audioplayers_linux-4.3.0.tar.gz",
+      "sha256": "\"15178b726b7cdee5364d0463c8d445630c4e0fb7d26612b73c767e7d25de9417\""
+    },
+    {
+      "name": "audioplayers_platform_interface",
+      "version": "7.2.0",
+      "url": "https://pub.dev/api/archives/audioplayers_platform_interface-7.2.0.tar.gz",
+      "sha256": "\"765f6f0e6dca55cb471c9483fc77700564b3484d19198aca4ebb5147c6c85acb\""
+    },
+    {
+      "name": "audioplayers_web",
+      "version": "5.3.0",
+      "url": "https://pub.dev/api/archives/audioplayers_web-5.3.0.tar.gz",
+      "sha256": "ae1e0103c865a03e273f6d13d97b93f5595eac09915729cd5e37ef96e2857319"
+    },
+    {
+      "name": "audioplayers_windows",
+      "version": "4.4.1",
+      "url": "https://pub.dev/api/archives/audioplayers_windows-4.4.1.tar.gz",
+      "sha256": "a70ae82bba2dfcb6eb03dd4815d737a2d46d33ea5a96a03f535cfcaac490e413"
+    },
+    {
+      "name": "autotrie",
+      "version": "2.0.0",
+      "url": "https://pub.dev/api/archives/autotrie-2.0.0.tar.gz",
+      "sha256": "\"55da6faefb53cfcb0abb2f2ca8636123fb40e35286bb57440d2cf467568188f8\""
+    },
+    {
+      "name": "battery_plus",
+      "version": "7.1.1",
+      "url": "https://pub.dev/api/archives/battery_plus-7.1.1.tar.gz",
+      "sha256": "\"3853aa1e18ea1d15493dd1d3edac05770b4b95c1e691fb85934c5fd3b1ac0fcc\""
+    },
+    {
+      "name": "battery_plus_platform_interface",
+      "version": "2.0.1",
+      "url": "https://pub.dev/api/archives/battery_plus_platform_interface-2.0.1.tar.gz",
+      "sha256": "e8342c0f32de4b1dfd0223114b6785e48e579bfc398da9471c9179b907fa4910"
+    },
+    {
+      "name": "boolean_selector",
+      "version": "2.1.2",
+      "url": "https://pub.dev/api/archives/boolean_selector-2.1.2.tar.gz",
+      "sha256": "\"8aab1771e1243a5063b8b0ff68042d67334e3feab9e95b9490f9a6ebf73b42ea\""
+    },
+    {
+      "name": "boxy",
+      "version": "2.3.0",
+      "url": "https://pub.dev/api/archives/boxy-2.3.0.tar.gz",
+      "sha256": "\"42ccafe13b2893878042acc5b7e2446025328e11a3197b0bb78db42ff76aa3f0\""
+    },
+    {
+      "name": "camera",
+      "version": "0.12.0+2",
+      "url": "https://pub.dev/api/archives/camera-0.12.0+2.tar.gz",
+      "sha256": "\"558230d6ce6ccea856b32d390db7e7b557adf4d9320aa614481bd3f2f608953f\""
+    },
+    {
+      "name": "camera_android_camerax",
+      "version": "0.7.4+7",
+      "url": "https://pub.dev/api/archives/camera_android_camerax-0.7.4+7.tar.gz",
+      "sha256": "a13f12f9c067679bf11f0f61e3f2079ac5c740388dec2e46d82e9f28ea093b4f"
+    },
+    {
+      "name": "camera_avfoundation",
+      "version": "0.10.3",
+      "url": "https://pub.dev/api/archives/camera_avfoundation-0.10.3.tar.gz",
+      "sha256": "\"843247230a583e04742ea1434ce3f91e536760922fab67c72ce46aa34fac3e9d\""
+    },
+    {
+      "name": "camera_platform_interface",
+      "version": "2.13.1",
+      "url": "https://pub.dev/api/archives/camera_platform_interface-2.13.1.tar.gz",
+      "sha256": "\"4524ca6eb4176b066864036ad4fe02c3e4863e63b77eadc21a5bf56824f43498\""
+    },
+    {
+      "name": "camera_web",
+      "version": "0.3.5+5",
+      "url": "https://pub.dev/api/archives/camera_web-0.3.5+5.tar.gz",
+      "sha256": "\"081441bd2f92b5841aa70ff4d6eddfe34078d97f9d085cc9e0f9d0102f145925\""
+    },
+    {
+      "name": "characters",
+      "version": "1.4.1",
+      "url": "https://pub.dev/api/archives/characters-1.4.1.tar.gz",
+      "sha256": "faf38497bda5ead2a8c7615f4f7939df04333478bf32e4173fcb06d428b5716b"
+    },
+    {
+      "name": "charcode",
+      "version": "1.4.0",
+      "url": "https://pub.dev/api/archives/charcode-1.4.0.tar.gz",
+      "sha256": "fb0f1107cac15a5ea6ef0a6ef71a807b9e4267c713bb93e00e92d737cc8dbd8a"
+    },
+    {
+      "name": "checked_yaml",
+      "version": "2.0.4",
+      "url": "https://pub.dev/api/archives/checked_yaml-2.0.4.tar.gz",
+      "sha256": "\"959525d3162f249993882720d52b7e0c833978df229be20702b33d48d91de70f\""
+    },
+    {
+      "name": "cli_util",
+      "version": "0.4.2",
+      "url": "https://pub.dev/api/archives/cli_util-0.4.2.tar.gz",
+      "sha256": "ff6785f7e9e3c38ac98b2fb035701789de90154024a75b6cb926445e83197d1c"
+    },
+    {
+      "name": "clock",
+      "version": "1.1.2",
+      "url": "https://pub.dev/api/archives/clock-1.1.2.tar.gz",
+      "sha256": "fddb70d9b5277016c77a80201021d40a2247104d9f4aa7bab7157b7e3f05b84b"
+    },
+    {
+      "name": "code_assets",
+      "version": "1.2.1",
+      "url": "https://pub.dev/api/archives/code_assets-1.2.1.tar.gz",
+      "sha256": "bf394f466ba9205f1812a0433b392d6af280f155f56651eda7c18cc32ed493b8"
+    },
+    {
+      "name": "collection",
+      "version": "1.19.1",
+      "url": "https://pub.dev/api/archives/collection-1.19.1.tar.gz",
+      "sha256": "\"2f5709ae4d3d59dd8f7cd309b4e023046b57d8a6c82130785d2b0e5868084e76\""
+    },
+    {
+      "name": "connectivity_plus",
+      "version": "7.3.1",
+      "url": "https://pub.dev/api/archives/connectivity_plus-7.3.1.tar.gz",
+      "sha256": "\"762c99f890ca8bf87f7337236f99edd42793843bc6c3631da294a76653a54bd0\""
+    },
+    {
+      "name": "connectivity_plus_platform_interface",
+      "version": "2.1.0",
+      "url": "https://pub.dev/api/archives/connectivity_plus_platform_interface-2.1.0.tar.gz",
+      "sha256": "\"3c09627c536d22fd24691a905cdd8b14520de69da52c7a97499c8be5284a32ed\""
+    },
+    {
+      "name": "cross_file",
+      "version": "0.3.5+5",
+      "url": "https://pub.dev/api/archives/cross_file-0.3.5+5.tar.gz",
+      "sha256": "f141ea4f277af142a0356955707f6556f37b03947d39d55585981a06ca437bd6"
+    },
+    {
+      "name": "crypto",
+      "version": "3.0.7",
+      "url": "https://pub.dev/api/archives/crypto-3.0.7.tar.gz",
+      "sha256": "c8ea0233063ba03258fbcf2ca4d6dadfefe14f02fab57702265467a19f27fadf"
+    },
+    {
+      "name": "cupertino_icons",
+      "version": "1.0.9",
+      "url": "https://pub.dev/api/archives/cupertino_icons-1.0.9.tar.gz",
+      "sha256": "\"41e005c33bd814be4d3096aff55b1908d419fde52ca656c8c47719ec745873cd\""
+    },
+    {
+      "name": "cupertino_ui",
+      "version": "1.1.2",
+      "url": "https://pub.dev/api/archives/cupertino_ui-1.1.2.tar.gz",
+      "sha256": "ea0b8170b40a86262b2fc21ac0625303f52df209dbf6fccc2b98b27eff44f6ce"
+    },
+    {
+      "name": "dart_earcut",
+      "version": "1.2.0",
+      "url": "https://pub.dev/api/archives/dart_earcut-1.2.0.tar.gz",
+      "sha256": "e485001bfc05dcbc437d7bfb666316182e3522d4c3f9668048e004d0eb2ce43b"
+    },
+    {
+      "name": "dart_polylabel2",
+      "version": "1.0.0",
+      "url": "https://pub.dev/api/archives/dart_polylabel2-1.0.0.tar.gz",
+      "sha256": "\"7eeab15ce72894e4bdba6a8765712231fc81be0bd95247de4ad9966abc57adc6\""
+    },
+    {
+      "name": "dbus",
+      "version": "0.7.15",
+      "url": "https://pub.dev/api/archives/dbus-0.7.15.tar.gz",
+      "sha256": "a48d5da28e89bd02196e80d81ed8d7954923d00a0f4a68cc20b575038f023383"
+    },
+    {
+      "name": "device_info_plus",
+      "version": "13.3.0",
+      "url": "https://pub.dev/api/archives/device_info_plus-13.3.0.tar.gz",
+      "sha256": "ade1c36f8355d6284c98e4a47992ea263887ed3d1acb281e37635dd45f04c4aa"
+    },
+    {
+      "name": "device_info_plus_platform_interface",
+      "version": "8.1.0",
+      "url": "https://pub.dev/api/archives/device_info_plus_platform_interface-8.1.0.tar.gz",
+      "sha256": "\"04b173a92e2d9161dfead145667037c8d834db725ce2e7b942bfe18fd2f45a46\""
+    },
+    {
+      "name": "equatable",
+      "version": "2.1.0",
+      "url": "https://pub.dev/api/archives/equatable-2.1.0.tar.gz",
+      "sha256": "\"3bce007a596ff8b3119c45d68aaef631272537c03d30e5d4534dd24bf4c5eaa2\""
+    },
+    {
+      "name": "extended_image",
+      "version": "10.1.0",
+      "url": "https://pub.dev/api/archives/extended_image-10.1.0.tar.gz",
+      "sha256": "e81d801cd692921f152834e01f39bba8b3d6302c48ad420d499c6062a7e24737"
+    },
+    {
+      "name": "extended_image_library",
+      "version": "5.0.1",
+      "url": "https://pub.dev/api/archives/extended_image_library-5.0.1.tar.gz",
+      "sha256": "\"1f9a24d3a00c2633891c6a7b5cab2807999eb2d5b597e5133b63f49d113811fe\""
+    },
+    {
+      "name": "fake_async",
+      "version": "1.3.3",
+      "url": "https://pub.dev/api/archives/fake_async-1.3.3.tar.gz",
+      "sha256": "\"5368f224a74523e8d2e7399ea1638b37aecfca824a3cc4dfdf77bf1fa905ac44\""
+    },
+    {
+      "name": "ffi",
+      "version": "2.2.0",
+      "url": "https://pub.dev/api/archives/ffi-2.2.0.tar.gz",
+      "sha256": "\"6d7fd89431262d8f3125e81b50d3847a091d846eafcd4fdb88dd06f36d705a45\""
+    },
+    {
+      "name": "ffi_leak_tracker",
+      "version": "0.1.2",
+      "url": "https://pub.dev/api/archives/ffi_leak_tracker-0.1.2.tar.gz",
+      "sha256": "\"4093d4ef9ca06ffe2786e73bfb25e22aa92112b9bb4ec941f11e3e6b61489a97\""
+    },
+    {
+      "name": "file",
+      "version": "7.0.1",
+      "url": "https://pub.dev/api/archives/file-7.0.1.tar.gz",
+      "sha256": "a3b4f84adafef897088c160faf7dfffb7696046cb13ae90b508c2cbc95d3b8d4"
+    },
+    {
+      "name": "file_picker",
+      "version": "13.2.0",
+      "url": "https://pub.dev/api/archives/file_picker-13.2.0.tar.gz",
+      "sha256": "f201f3cbbb38ea5cd4e6896549662690f445a66261484f8ad697351c1ca25581"
+    },
+    {
+      "name": "file_picker_darwin",
+      "version": "2.3.4",
+      "url": "https://pub.dev/api/archives/file_picker_darwin-2.3.4.tar.gz",
+      "sha256": "bd172f8ddec522f9bd9a26365545320f130a6ab7839eb2a634051fab4ced7eb7"
+    },
+    {
+      "name": "file_picker_linux",
+      "version": "2.0.0",
+      "url": "https://pub.dev/api/archives/file_picker_linux-2.0.0.tar.gz",
+      "sha256": "e7db600f50672ce5ebbe422ac0906e0f3d2a476188cc93e7126afee12bf08063"
+    },
+    {
+      "name": "file_picker_platform_interface",
+      "version": "4.2.0",
+      "url": "https://pub.dev/api/archives/file_picker_platform_interface-4.2.0.tar.gz",
+      "sha256": "\"336e7168306834a2b68e6168ed768e00d3fabeac23154d5793e277ca9f97cf20\""
+    },
+    {
+      "name": "file_picker_web",
+      "version": "4.2.0",
+      "url": "https://pub.dev/api/archives/file_picker_web-4.2.0.tar.gz",
+      "sha256": "a2288008280aabe371aff029466b3405e60838e0a1d714767488c59b926c8b8c"
+    },
+    {
+      "name": "fixnum",
+      "version": "1.1.1",
+      "url": "https://pub.dev/api/archives/fixnum-1.1.1.tar.gz",
+      "sha256": "b6dc7065e46c974bc7c5f143080a6764ec7a4be6da1285ececdc37be96de53be"
+    },
+    {
+      "name": "fl_chart",
+      "version": "1.2.0",
+      "url": "https://pub.dev/api/archives/fl_chart-1.2.0.tar.gz",
+      "sha256": "b938f77d042cbcd822936a7a359a7235bad8bd72070de1f827efc2cc297ac888"
+    },
+    {
+      "name": "flutter_animate",
+      "version": "4.5.2",
+      "url": "https://pub.dev/api/archives/flutter_animate-4.5.2.tar.gz",
+      "sha256": "\"7befe2d3252728afb77aecaaea1dec88a89d35b9b1d2eea6d04479e8af9117b5\""
+    },
+    {
+      "name": "flutter_highlight",
+      "version": "0.7.0",
+      "url": "https://pub.dev/api/archives/flutter_highlight-0.7.0.tar.gz",
+      "sha256": "\"7b96333867aa07e122e245c033b8ad622e4e3a42a1a2372cbb098a2541d8782c\""
+    },
+    {
+      "name": "flutter_launcher_icons",
+      "version": "0.14.4",
+      "url": "https://pub.dev/api/archives/flutter_launcher_icons-0.14.4.tar.gz",
+      "sha256": "\"10f13781741a2e3972126fae08393d3c4e01fa4cd7473326b94b72cf594195e7\""
+    },
+    {
+      "name": "flutter_lints",
+      "version": "1.0.4",
+      "url": "https://pub.dev/api/archives/flutter_lints-1.0.4.tar.gz",
+      "sha256": "b543301ad291598523947dc534aaddc5aaad597b709d2426d3a0e0d44c5cb493"
+    },
+    {
+      "name": "flutter_local_notifications",
+      "version": "22.3.2",
+      "url": "https://pub.dev/api/archives/flutter_local_notifications-22.3.2.tar.gz",
+      "sha256": "\"9ee28742343dd13df758bb4185e8ded37ac2d1aeca6648c3ba7862c99797517e\""
+    },
+    {
+      "name": "flutter_local_notifications_linux",
+      "version": "8.0.2",
+      "url": "https://pub.dev/api/archives/flutter_local_notifications_linux-8.0.2.tar.gz",
+      "sha256": "\"3b89a4bf095fa5f8a99beeabf982c5bd506c3ad25e7b9e61da945e994dc5b615\""
+    },
+    {
+      "name": "flutter_local_notifications_platform_interface",
+      "version": "12.2.0",
+      "url": "https://pub.dev/api/archives/flutter_local_notifications_platform_interface-12.2.0.tar.gz",
+      "sha256": "\"43c3761d916c9bd3d5c7ebbc44d82f4990329840c0c5d62ad5260cc1b5d399bd\""
+    },
+    {
+      "name": "flutter_local_notifications_web",
+      "version": "1.0.0",
+      "url": "https://pub.dev/api/archives/flutter_local_notifications_web-1.0.0.tar.gz",
+      "sha256": "\"516afaf97a2d1e67a036c6617321b00d205d72f7a67b6eccf936cd565f985878\""
+    },
+    {
+      "name": "flutter_local_notifications_windows",
+      "version": "3.1.1",
+      "url": "https://pub.dev/api/archives/flutter_local_notifications_windows-3.1.1.tar.gz",
+      "sha256": "\"6f43bdd03b171b7a90f22647506fea33e2bb12294b7c7c7a3d690e960a382945\""
+    },
+    {
+      "name": "flutter_map",
+      "version": "8.3.2",
+      "url": "https://pub.dev/api/archives/flutter_map-8.3.2.tar.gz",
+      "sha256": "\"9bbe5472f66ae648d2ca2efbce97fcaa04e71261fabd3e062f26728222d7f767\""
+    },
+    {
+      "name": "flutter_map_animations",
+      "version": "0.10.0",
+      "url": "https://pub.dev/api/archives/flutter_map_animations-0.10.0.tar.gz",
+      "sha256": "fda31e6c10d599b6384cf58609ff0c6c3f59aaf55a282db9bba31a2e9788bfdc"
+    },
+    {
+      "name": "flutter_markdown_plus",
+      "version": "1.0.12",
+      "url": "https://pub.dev/api/archives/flutter_markdown_plus-1.0.12.tar.gz",
+      "sha256": "fce641d6c2106cc495de1cd603f97a4f9d615a97a64011928ded380dbdade935"
+    },
+    {
+      "name": "flutter_markdown_plus_latex",
+      "version": "1.0.5",
+      "url": "https://pub.dev/api/archives/flutter_markdown_plus_latex-1.0.5.tar.gz",
+      "sha256": "\"2e7698b291f0657ca445efab730bb25a8c5851037e882cb7bf47d16a5c218de7\""
+    },
+    {
+      "name": "flutter_math_fork",
+      "version": "0.7.4",
+      "url": "https://pub.dev/api/archives/flutter_math_fork-0.7.4.tar.gz",
+      "sha256": "\"6d5f2f1aa57ae539ffb0a04bb39d2da67af74601d685a161aff7ce5bda5fa407\""
+    },
+    {
+      "name": "flutter_plugin_android_lifecycle",
+      "version": "2.0.35",
+      "url": "https://pub.dev/api/archives/flutter_plugin_android_lifecycle-2.0.35.tar.gz",
+      "sha256": "\"3854fe5e3bff0b113c658f260b90c95dea17c92db0f2addeac2e343dd9969785\""
+    },
+    {
+      "name": "flutter_secure_storage",
+      "version": "10.3.1",
+      "url": "https://pub.dev/api/archives/flutter_secure_storage-10.3.1.tar.gz",
+      "sha256": "\"7686b1d6a29985dcbb808c59518226e603e3bfa7c0ddfd1a0d00e4cda77c868e\""
+    },
+    {
+      "name": "flutter_secure_storage_darwin",
+      "version": "0.3.2",
+      "url": "https://pub.dev/api/archives/flutter_secure_storage_darwin-0.3.2.tar.gz",
+      "sha256": "\"82329fa5cdf343773b1b6897dea959105a29f092454259edff92f9f6637e8149\""
+    },
+    {
+      "name": "flutter_secure_storage_linux",
+      "version": "3.0.2",
+      "url": "https://pub.dev/api/archives/flutter_secure_storage_linux-3.0.2.tar.gz",
+      "sha256": "\"76fa9c841b3b1619fc5b5bc36efc7d158fa2356f223b6caeb1d0c80a54168546\""
+    },
+    {
+      "name": "flutter_secure_storage_platform_interface",
+      "version": "2.0.3",
+      "url": "https://pub.dev/api/archives/flutter_secure_storage_platform_interface-2.0.3.tar.gz",
+      "sha256": "\"788060052712555182aba55ecb5f8b6e5cb9cfe8f776c83249a61fe3ce877db4\""
+    },
+    {
+      "name": "flutter_secure_storage_web",
+      "version": "2.1.1",
+      "url": "https://pub.dev/api/archives/flutter_secure_storage_web-2.1.1.tar.gz",
+      "sha256": "\"073a62b3aeb866ab4ce795f960413948e51e5a42a9b0c8333b6daf5bb3208a1c\""
+    },
+    {
+      "name": "flutter_secure_storage_windows",
+      "version": "4.2.2",
+      "url": "https://pub.dev/api/archives/flutter_secure_storage_windows-4.2.2.tar.gz",
+      "sha256": "\"471951813a97006d899db4948acc654a4f28c440083ea08178935ce20b173ec1\""
+    },
+    {
+      "name": "flutter_shaders",
+      "version": "0.1.3",
+      "url": "https://pub.dev/api/archives/flutter_shaders-0.1.3.tar.gz",
+      "sha256": "\"34794acadd8275d971e02df03afee3dee0f98dbfb8c4837082ad0034f612a3e2\""
+    },
+    {
+      "name": "flutter_spinkit",
+      "version": "5.2.2",
+      "url": "https://pub.dev/api/archives/flutter_spinkit-5.2.2.tar.gz",
+      "sha256": "\"77850df57c00dc218bfe96071d576a8babec24cf58b2ed121c83cca4a2fdce7f\""
+    },
+    {
+      "name": "flutter_svg",
+      "version": "2.3.0",
+      "url": "https://pub.dev/api/archives/flutter_svg-2.3.0.tar.gz",
+      "sha256": "\"35882981abcbfb8c15b286f0cd690ff25bac12d95eff3e25ee207f37d4c42e7f\""
+    },
+    {
+      "name": "flutter_timezone",
+      "version": "5.1.1",
+      "url": "https://pub.dev/api/archives/flutter_timezone-5.1.1.tar.gz",
+      "sha256": "\"7830bc64bef0b003468fc1f58fc3f3faf54817f8cd6e68fa818b306560410d68\""
+    },
+    {
+      "name": "geoclue",
+      "version": "0.1.1",
+      "url": "https://pub.dev/api/archives/geoclue-0.1.1.tar.gz",
+      "sha256": "c2a998c77474fc57aa00c6baa2928e58f4b267649057a1c76738656e9dbd2a7f"
+    },
+    {
+      "name": "geolocator",
+      "version": "14.0.2",
+      "url": "https://pub.dev/api/archives/geolocator-14.0.2.tar.gz",
+      "sha256": "\"79939537046c9025be47ec645f35c8090ecadb6fe98eba146a0d25e8c1357516\""
+    },
+    {
+      "name": "geolocator_android",
+      "version": "5.0.3",
+      "url": "https://pub.dev/api/archives/geolocator_android-5.0.3.tar.gz",
+      "sha256": "\"86ea1654e4f61ff51466848e91c116b422d6010ea269fda0fbe1af7e9e742ce1\""
+    },
+    {
+      "name": "geolocator_apple",
+      "version": "2.3.14",
+      "url": "https://pub.dev/api/archives/geolocator_apple-2.3.14.tar.gz",
+      "sha256": "\"853803d6bb1713c094e935b4a5ae5f19c0308acf81da13fa9ff84fb4c70c0b73\""
+    },
+    {
+      "name": "geolocator_linux",
+      "version": "0.2.6",
+      "url": "https://pub.dev/api/archives/geolocator_linux-0.2.6.tar.gz",
+      "sha256": "\"3da7420f11c3496511a5bd3c18fd67b88e5659f12e46b7ce00a788f6996e850a\""
+    },
+    {
+      "name": "geolocator_platform_interface",
+      "version": "4.3.0",
+      "url": "https://pub.dev/api/archives/geolocator_platform_interface-4.3.0.tar.gz",
+      "sha256": "\"94db8255dc183d268765df682580440617ca35877fc82cacb5420ad03b86198d\""
+    },
+    {
+      "name": "geolocator_web",
+      "version": "4.1.4",
+      "url": "https://pub.dev/api/archives/geolocator_web-4.1.4.tar.gz",
+      "sha256": "\"19e485a0f8d6a88abcf9c53cba3a4105e14b7435ed8ac1c108c067b938fe8429\""
+    },
+    {
+      "name": "geolocator_windows",
+      "version": "0.2.5",
+      "url": "https://pub.dev/api/archives/geolocator_windows-0.2.5.tar.gz",
+      "sha256": "\"175435404d20278ffd220de83c2ca293b73db95eafbdc8131fe8609be1421eb6\""
+    },
+    {
+      "name": "google_mobile_ads",
+      "version": "9.1.0",
+      "url": "https://pub.dev/api/archives/google_mobile_ads-9.1.0.tar.gz",
+      "sha256": "\"8094e1ace8b0da33fe79027ca6959763c96a28855025cb7c8ec60838e1d56ed8\""
+    },
+    {
+      "name": "graphs",
+      "version": "2.3.2",
+      "url": "https://pub.dev/api/archives/graphs-2.3.2.tar.gz",
+      "sha256": "\"741bbf84165310a68ff28fe9e727332eef1407342fca52759cb21ad8177bb8d0\""
+    },
+    {
+      "name": "gsettings",
+      "version": "0.2.8",
+      "url": "https://pub.dev/api/archives/gsettings-0.2.8.tar.gz",
+      "sha256": "\"1b0ce661f5436d2db1e51f3c4295a49849f03d304003a7ba177d01e3a858249c\""
+    },
+    {
+      "name": "highlight",
+      "version": "0.7.0",
+      "url": "https://pub.dev/api/archives/highlight-0.7.0.tar.gz",
+      "sha256": "\"5353a83ffe3e3eca7df0abfb72dcf3fa66cc56b953728e7113ad4ad88497cf21\""
+    },
+    {
+      "name": "hive",
+      "version": "2.2.3",
+      "url": "https://pub.dev/api/archives/hive-2.2.3.tar.gz",
+      "sha256": "\"8dcf6db979d7933da8217edcec84e9df1bdb4e4edc7fc77dbd5aa74356d6d941\""
+    },
+    {
+      "name": "hooks",
+      "version": "2.0.2",
+      "url": "https://pub.dev/api/archives/hooks-2.0.2.tar.gz",
+      "sha256": "\"9a62a50b50b769a737bc0a8ff381f333529df3ab746b2f6b02e83760231455ba\""
+    },
+    {
+      "name": "http",
+      "version": "1.6.0",
+      "url": "https://pub.dev/api/archives/http-1.6.0.tar.gz",
+      "sha256": "\"87721a4a50b19c7f1d49001e51409bddc46303966ce89a65af4f4e6004896412\""
+    },
+    {
+      "name": "http_client_helper",
+      "version": "3.0.0",
+      "url": "https://pub.dev/api/archives/http_client_helper-3.0.0.tar.gz",
+      "sha256": "\"8a9127650734da86b5c73760de2b404494c968a3fd55602045ffec789dac3cb1\""
+    },
+    {
+      "name": "http_parser",
+      "version": "4.1.2",
+      "url": "https://pub.dev/api/archives/http_parser-4.1.2.tar.gz",
+      "sha256": "\"178d74305e7866013777bab2c3d8726205dc5a4dd935297175b19a23a2e66571\""
+    },
+    {
+      "name": "image",
+      "version": "4.9.2",
+      "url": "https://pub.dev/api/archives/image-4.9.2.tar.gz",
+      "sha256": "\"1976370a4df3091bb0f72409c187ad1f9132a818bc6b95ca59c0bae1c75c688e\""
+    },
+    {
+      "name": "intl",
+      "version": "0.20.3",
+      "url": "https://pub.dev/api/archives/intl-0.20.3.tar.gz",
+      "sha256": "\"1ca20c894b1717686a2319b8548763d812bc0aabdac580420a44c5178c57a867\""
+    },
+    {
+      "name": "jni",
+      "version": "1.0.0",
+      "url": "https://pub.dev/api/archives/jni-1.0.0.tar.gz",
+      "sha256": "c2230682d5bc2362c1c9e8d3c7f406d9cbba23ab3f2e203a025dd47e0fb2e68f"
+    },
+    {
+      "name": "jni_flutter",
+      "version": "1.0.3",
+      "url": "https://pub.dev/api/archives/jni_flutter-1.0.3.tar.gz",
+      "sha256": "b2310cdd4c18c65c081ab141a41efa94aa26c65431803703ece51996f174f351"
+    },
+    {
+      "name": "js",
+      "version": "0.7.2",
+      "url": "https://pub.dev/api/archives/js-0.7.2.tar.gz",
+      "sha256": "\"53385261521cc4a0c4658fd0ad07a7d14591cf8fc33abbceae306ddb974888dc\""
+    },
+    {
+      "name": "json_annotation",
+      "version": "4.12.0",
+      "url": "https://pub.dev/api/archives/json_annotation-4.12.0.tar.gz",
+      "sha256": "\"2a743920d81b7910627f68ee2c9ac1fc0bfee32b9fc3403587d7c6791ca12f80\""
+    },
+    {
+      "name": "latlong2",
+      "version": "0.9.1",
+      "url": "https://pub.dev/api/archives/latlong2-0.9.1.tar.gz",
+      "sha256": "\"98227922caf49e6056f91b6c56945ea1c7b166f28ffcd5fb8e72fc0b453cc8fe\""
+    },
+    {
+      "name": "leak_tracker",
+      "version": "11.0.2",
+      "url": "https://pub.dev/api/archives/leak_tracker-11.0.2.tar.gz",
+      "sha256": "\"33e2e26bdd85a0112ec15400c8cbffea70d0f9c3407491f672a2fad47915e2de\""
+    },
+    {
+      "name": "leak_tracker_flutter_testing",
+      "version": "3.0.10",
+      "url": "https://pub.dev/api/archives/leak_tracker_flutter_testing-3.0.10.tar.gz",
+      "sha256": "\"1dbc140bb5a23c75ea9c4811222756104fbcd1a27173f0c34ca01e16bea473c1\""
+    },
+    {
+      "name": "leak_tracker_testing",
+      "version": "3.0.2",
+      "url": "https://pub.dev/api/archives/leak_tracker_testing-3.0.2.tar.gz",
+      "sha256": "\"8d5a2d49f4a66b49744b23b018848400d23e54caf9463f4eb20df3eb8acb2eb1\""
+    },
+    {
+      "name": "linked_scroll_controller",
+      "version": "0.2.0",
+      "url": "https://pub.dev/api/archives/linked_scroll_controller-0.2.0.tar.gz",
+      "sha256": "e6020062bcf4ffc907ee7fd090fa971e65d8dfaac3c62baf601a3ced0b37986a"
+    },
+    {
+      "name": "lints",
+      "version": "1.0.1",
+      "url": "https://pub.dev/api/archives/lints-1.0.1.tar.gz",
+      "sha256": "a2c3d198cb5ea2e179926622d433331d8b58374ab8f29cdda6e863bd62fd369c"
+    },
+    {
+      "name": "local_auth",
+      "version": "3.0.2",
+      "url": "https://pub.dev/api/archives/local_auth-3.0.2.tar.gz",
+      "sha256": "ecf24edf2283c509ecd217e3595f6f71034b68888d28ad1dae6bfa0857b816ac"
+    },
+    {
+      "name": "local_auth_android",
+      "version": "2.0.9",
+      "url": "https://pub.dev/api/archives/local_auth_android-2.0.9.tar.gz",
+      "sha256": "fdb936d59ab945c7af297defd67bd1ed87b11b6db1bc16d01e94677a8f1c38ec"
+    },
+    {
+      "name": "local_auth_darwin",
+      "version": "2.0.3",
+      "url": "https://pub.dev/api/archives/local_auth_darwin-2.0.3.tar.gz",
+      "sha256": "a8c3d4e17454111f7fd31ff72a31222359f6059f7fe956c2dcfe0f88f49826d4"
+    },
+    {
+      "name": "local_auth_platform_interface",
+      "version": "1.1.0",
+      "url": "https://pub.dev/api/archives/local_auth_platform_interface-1.1.0.tar.gz",
+      "sha256": "f98b8e388588583d3f781f6806e4f4c9f9e189d898d27f0c249b93a1973dd122"
+    },
+    {
+      "name": "local_auth_windows",
+      "version": "2.0.1",
+      "url": "https://pub.dev/api/archives/local_auth_windows-2.0.1.tar.gz",
+      "sha256": "be12c5b8ba5e64896983123655c5f67d2484ecfcc95e367952ad6e3bff94cb16"
+    },
+    {
+      "name": "logging",
+      "version": "1.3.0",
+      "url": "https://pub.dev/api/archives/logging-1.3.0.tar.gz",
+      "sha256": "c8245ada5f1717ed44271ed1c26b8ce85ca3228fd2ffdb75468ab01979309d61"
+    },
+    {
+      "name": "lottie",
+      "version": "3.3.3",
+      "url": "https://pub.dev/api/archives/lottie-3.3.3.tar.gz",
+      "sha256": "\"8b6359a7422167014aa73ce763fa133fb832065dcc0ac4d1dec1f603a5cef7d0\""
+    },
+    {
+      "name": "lucide_icons_flutter",
+      "version": "3.1.20",
+      "url": "https://pub.dev/api/archives/lucide_icons_flutter-3.1.20.tar.gz",
+      "sha256": "\"50a21003cfe094e33b87e780d62ed5be84c32273dec1ba04547aab7df3cba00c\""
+    },
+    {
+      "name": "markdown",
+      "version": "7.3.1",
+      "url": "https://pub.dev/api/archives/markdown-7.3.1.tar.gz",
+      "sha256": "ee85086ad7698b42522c6ad42fe195f1b9898e4d974a1af4576c1a3a176cada9"
+    },
+    {
+      "name": "matcher",
+      "version": "0.12.20",
+      "url": "https://pub.dev/api/archives/matcher-0.12.20.tar.gz",
+      "sha256": "\"31bd099b47c10cd1aeb55146a2d46ce0277630ecef3f7dae54ad7873f36696cd\""
+    },
+    {
+      "name": "material_color_utilities",
+      "version": "0.13.0",
+      "url": "https://pub.dev/api/archives/material_color_utilities-0.13.0.tar.gz",
+      "sha256": "\"9c337007e82b1889149c82ed242ed1cb24a66044e30979c44912381e9be4c48b\""
+    },
+    {
+      "name": "material_ui",
+      "version": "1.6.0",
+      "url": "https://pub.dev/api/archives/material_ui-1.6.0.tar.gz",
+      "sha256": "\"98ab9eda579ecae623e4b376c603035c5def78ce706f735f30bd632af5814695\""
+    },
+    {
+      "name": "media_kit",
+      "version": "1.2.6",
+      "url": "https://pub.dev/api/archives/media_kit-1.2.6.tar.gz",
+      "sha256": "ae9e79597500c7ad6083a3c7b7b7544ddabfceacce7ae5c9709b0ec16a5d6643"
+    },
+    {
+      "name": "media_kit_libs_android_video",
+      "version": "1.3.8",
+      "url": "https://pub.dev/api/archives/media_kit_libs_android_video-1.3.8.tar.gz",
+      "sha256": "\"3f6274e5ab2de512c286a25c327288601ee445ed8ac319e0ef0b66148bd8f76c\""
+    },
+    {
+      "name": "media_kit_libs_ios_video",
+      "version": "1.1.4",
+      "url": "https://pub.dev/api/archives/media_kit_libs_ios_video-1.1.4.tar.gz",
+      "sha256": "b5382994eb37a4564c368386c154ad70ba0cc78dacdd3fb0cd9f30db6d837991"
+    },
+    {
+      "name": "media_kit_libs_linux",
+      "version": "1.2.1",
+      "url": "https://pub.dev/api/archives/media_kit_libs_linux-1.2.1.tar.gz",
+      "sha256": "\"2b473399a49ec94452c4d4ae51cfc0f6585074398d74216092bf3d54aac37ecf\""
+    },
+    {
+      "name": "media_kit_libs_macos_video",
+      "version": "1.1.4",
+      "url": "https://pub.dev/api/archives/media_kit_libs_macos_video-1.1.4.tar.gz",
+      "sha256": "f26aa1452b665df288e360393758f84b911f70ffb3878032e1aabba23aa1032d"
+    },
+    {
+      "name": "media_kit_libs_video",
+      "version": "1.0.7",
+      "url": "https://pub.dev/api/archives/media_kit_libs_video-1.0.7.tar.gz",
+      "sha256": "\"2b235b5dac79c6020e01eef5022c6cc85fedc0df1738aadc6ea489daa12a92a9\""
+    },
+    {
+      "name": "media_kit_libs_windows_video",
+      "version": "1.0.11",
+      "url": "https://pub.dev/api/archives/media_kit_libs_windows_video-1.0.11.tar.gz",
+      "sha256": "dff76da2778729ab650229e6b4ec6ec111eb5151431002cbd7ea304ff1f112ab"
+    },
+    {
+      "name": "media_kit_video",
+      "version": "2.0.1",
+      "url": "https://pub.dev/api/archives/media_kit_video-2.0.1.tar.gz",
+      "sha256": "afaa509e7b7e0bf247557a3a740cde903a52c34ace9810f94500e127bd7b043d"
+    },
+    {
+      "name": "meta",
+      "version": "1.19.0",
+      "url": "https://pub.dev/api/archives/meta-1.19.0.tar.gz",
+      "sha256": "\"307249ce4ff29d58a18e97f6345f539382eb9c9c29ecda628900f31de0443dd9\""
+    },
+    {
+      "name": "mgrs_dart",
+      "version": "3.0.0",
+      "url": "https://pub.dev/api/archives/mgrs_dart-3.0.0.tar.gz",
+      "sha256": "\"385e7168ecc77eb545220223c49eef8ab249da7bf57f22781c40a04d23fb196f\""
+    },
+    {
+      "name": "mime",
+      "version": "2.1.0",
+      "url": "https://pub.dev/api/archives/mime-2.1.0.tar.gz",
+      "sha256": "bd47de35f07e27267e69c8c8b22edf9473bfee170a60d60fcc93730c5144b7f6"
+    },
+    {
+      "name": "mocktail",
+      "version": "1.0.5",
+      "url": "https://pub.dev/api/archives/mocktail-1.0.5.tar.gz",
+      "sha256": "\"5e1bf53cc7baa8062a33b84424deb61513858ea05c601b8509e683815b5914aa\""
+    },
+    {
+      "name": "msgpack_dart",
+      "version": "1.0.1",
+      "url": "https://pub.dev/api/archives/msgpack_dart-1.0.1.tar.gz",
+      "sha256": "c2d235ed01f364719b5296aecf43ac330f0d7bc865fa134d0d7910a40454dffb"
+    },
+    {
+      "name": "nested",
+      "version": "1.0.0",
+      "url": "https://pub.dev/api/archives/nested-1.0.0.tar.gz",
+      "sha256": "\"03bac4c528c64c95c722ec99280375a6f2fc708eec17c7b3f07253b626cd2a20\""
+    },
+    {
+      "name": "nm",
+      "version": "0.5.0",
+      "url": "https://pub.dev/api/archives/nm-0.5.0.tar.gz",
+      "sha256": "\"2c9aae4127bdc8993206464fcc063611e0e36e72018696cd9631023a31b24254\""
+    },
+    {
+      "name": "objective_c",
+      "version": "9.5.0",
+      "url": "https://pub.dev/api/archives/objective_c-9.5.0.tar.gz",
+      "sha256": "b7fb95a6d9a4f009edd63dc5ac69f07420b23a16161c6dd8660290b59c602e8e"
+    },
+    {
+      "name": "package_config",
+      "version": "2.2.0",
+      "url": "https://pub.dev/api/archives/package_config-2.2.0.tar.gz",
+      "sha256": "f096c55ebb7deb7e384101542bfba8c52696c1b56fca2eb62827989ef2353bbc"
+    },
+    {
+      "name": "package_info_plus",
+      "version": "10.2.2",
+      "url": "https://pub.dev/api/archives/package_info_plus-10.2.2.tar.gz",
+      "sha256": "\"73ef2cd5c11a7548f9b7f6fc2a4f6113de2e64aa2a70de63feede95548822908\""
+    },
+    {
+      "name": "package_info_plus_platform_interface",
+      "version": "4.1.0",
+      "url": "https://pub.dev/api/archives/package_info_plus_platform_interface-4.1.0.tar.gz",
+      "sha256": "db762cb2f4f25ee60fb6359773861b0f199e00b90d237bd85a76a1e806b46ef4"
+    },
+    {
+      "name": "pasteboard",
+      "version": "0.5.0",
+      "url": "https://pub.dev/api/archives/pasteboard-0.5.0.tar.gz",
+      "sha256": "fedbe8da188d2f713aa8b01260737342e6e1087534a3ab26e1a719f8d3e8f32f"
+    },
+    {
+      "name": "path",
+      "version": "1.9.1",
+      "url": "https://pub.dev/api/archives/path-1.9.1.tar.gz",
+      "sha256": "\"75cca69d1490965be98c73ceaea117e8a04dd21217b37b292c9ddbec0d955bc5\""
+    },
+    {
+      "name": "path_parsing",
+      "version": "1.1.0",
+      "url": "https://pub.dev/api/archives/path_parsing-1.1.0.tar.gz",
+      "sha256": "\"883402936929eac138ee0a45da5b0f2c80f89913e6dc3bf77eb65b84b409c6ca\""
+    },
+    {
+      "name": "path_provider",
+      "version": "2.1.6",
+      "url": "https://pub.dev/api/archives/path_provider-2.1.6.tar.gz",
+      "sha256": "a7f4874f987173da295a61c181b8ee71dab59b332a486b391babf26a1b884825"
+    },
+    {
+      "name": "path_provider_android",
+      "version": "2.3.1",
+      "url": "https://pub.dev/api/archives/path_provider_android-2.3.1.tar.gz",
+      "sha256": "\"69cbd515a62b94d32a7944f086b2f82b4ac40a1d45bebfc00813a430ab2dabcd\""
+    },
+    {
+      "name": "path_provider_foundation",
+      "version": "2.6.0",
+      "url": "https://pub.dev/api/archives/path_provider_foundation-2.6.0.tar.gz",
+      "sha256": "\"2a376b7d6392d80cd3705782d2caa734ca4727776db0b6ec36ef3f1855197699\""
+    },
+    {
+      "name": "path_provider_linux",
+      "version": "2.2.2",
+      "url": "https://pub.dev/api/archives/path_provider_linux-2.2.2.tar.gz",
+      "sha256": "\"58c2005f147315b11e9b4a7bc889cd5203e250cba8e3f012dae259b4972b5c16\""
+    },
+    {
+      "name": "path_provider_platform_interface",
+      "version": "2.1.3",
+      "url": "https://pub.dev/api/archives/path_provider_platform_interface-2.1.3.tar.gz",
+      "sha256": "\"484838772624c3a4b94f1e44a3e19897fee738f2d5c4ce448443b0417f7c9dda\""
+    },
+    {
+      "name": "path_provider_windows",
+      "version": "2.3.0",
+      "url": "https://pub.dev/api/archives/path_provider_windows-2.3.0.tar.gz",
+      "sha256": "bd6f00dbd873bfb70d0761682da2b3a2c2fccc2b9e84c495821639601d81afe7"
+    },
+    {
+      "name": "permission_handler",
+      "version": "12.0.1",
+      "url": "https://pub.dev/api/archives/permission_handler-12.0.1.tar.gz",
+      "sha256": "bc917da36261b00137bbc8896bf1482169cd76f866282368948f032c8c1caae1"
+    },
+    {
+      "name": "permission_handler_android",
+      "version": "13.0.1",
+      "url": "https://pub.dev/api/archives/permission_handler_android-13.0.1.tar.gz",
+      "sha256": "\"1e3bc410ca1bf84662104b100eb126e066cb55791b7451307f9708d4007350e6\""
+    },
+    {
+      "name": "permission_handler_apple",
+      "version": "9.6.1",
+      "url": "https://pub.dev/api/archives/permission_handler_apple-9.6.1.tar.gz",
+      "sha256": "f49cb15a064ea9d974fc7fbb302099353b7b170d07284e86e264561579e5bcf8"
+    },
+    {
+      "name": "permission_handler_html",
+      "version": "0.1.4+1",
+      "url": "https://pub.dev/api/archives/permission_handler_html-0.1.4+1.tar.gz",
+      "sha256": "\"6ea98b3f17f60d3b527f2647ed2ab4dc0f6bfe25b22cb1c363f5d8f62252f6ac\""
+    },
+    {
+      "name": "permission_handler_platform_interface",
+      "version": "4.4.0",
+      "url": "https://pub.dev/api/archives/permission_handler_platform_interface-4.4.0.tar.gz",
+      "sha256": "a5c8a97ecf5616112a5b16d4b8e9ec0e5ae90ef63ac69c0d7b8ae240be760b23"
+    },
+    {
+      "name": "permission_handler_windows",
+      "version": "0.2.2",
+      "url": "https://pub.dev/api/archives/permission_handler_windows-0.2.2.tar.gz",
+      "sha256": "caeae01858a0a7d2df67a445ac98e1ad95e55a0e77c73044f4e9b1c8c2289cbd"
+    },
+    {
+      "name": "petitparser",
+      "version": "7.0.2",
+      "url": "https://pub.dev/api/archives/petitparser-7.0.2.tar.gz",
+      "sha256": "\"91bd59303e9f769f108f8df05e371341b15d59e995e6806aefab827b58336675\""
+    },
+    {
+      "name": "platform",
+      "version": "3.1.6",
+      "url": "https://pub.dev/api/archives/platform-3.1.6.tar.gz",
+      "sha256": "\"5d6b1b0036a5f331ebc77c850ebc8506cbc1e9416c27e59b439f917a902a4984\""
+    },
+    {
+      "name": "plugin_platform_interface",
+      "version": "2.1.8",
+      "url": "https://pub.dev/api/archives/plugin_platform_interface-2.1.8.tar.gz",
+      "sha256": "\"4820fbfdb9478b1ebae27888254d445073732dae3d6ea81f0b7e06d5dedc3f02\""
+    },
+    {
+      "name": "posix",
+      "version": "6.5.2",
+      "url": "https://pub.dev/api/archives/posix-6.5.2.tar.gz",
+      "sha256": "bc1bad54ad2b735816e31f8d4600cfde6c7839975085ddfbca48b6c9f7c4044e"
+    },
+    {
+      "name": "process",
+      "version": "5.0.6",
+      "url": "https://pub.dev/api/archives/process-5.0.6.tar.gz",
+      "sha256": "\"4242ba3508d37e01808bdf71ad1d5bb93a8d671bf2e7450e6b1b353fb0808891\""
+    },
+    {
+      "name": "proj4dart",
+      "version": "3.0.0",
+      "url": "https://pub.dev/api/archives/proj4dart-3.0.0.tar.gz",
+      "sha256": "ddcedc1f7876e62717de43ab3491e2829bdad0b028261805f94aa080967e5859"
+    },
+    {
+      "name": "provider",
+      "version": "6.1.5+1",
+      "url": "https://pub.dev/api/archives/provider-6.1.5+1.tar.gz",
+      "sha256": "\"4e82183fa20e5ca25703ead7e05de9e4cceed1fbd1eadc1ac3cb6f565a09f272\""
+    },
+    {
+      "name": "pub_semver",
+      "version": "2.2.1",
+      "url": "https://pub.dev/api/archives/pub_semver-2.2.1.tar.gz",
+      "sha256": "\"261236774e8b1d69cfc6b9eabbc96c40f25e7a2d6b171f3385d4f65d5734fb24\""
+    },
+    {
+      "name": "record",
+      "version": "7.1.2",
+      "url": "https://pub.dev/api/archives/record-7.1.2.tar.gz",
+      "sha256": "\"7c4467dec63435c9206db183f8a4672cf8a62f5e5579e45803ceada8330756e7\""
+    },
+    {
+      "name": "record_android",
+      "version": "2.2.0",
+      "url": "https://pub.dev/api/archives/record_android-2.2.0.tar.gz",
+      "sha256": "f5080279259c4ad769590f1c165762eaa4e414178adc2e2fab137103228e07ac"
+    },
+    {
+      "name": "record_ios",
+      "version": "2.1.1",
+      "url": "https://pub.dev/api/archives/record_ios-2.1.1.tar.gz",
+      "sha256": "\"21d189f49a598af4697dac4cc9e48389ac0a1fb3e916622b5504a58d9b96313e\""
+    },
+    {
+      "name": "record_linux",
+      "version": "2.1.3",
+      "url": "https://pub.dev/api/archives/record_linux-2.1.3.tar.gz",
+      "sha256": "\"00c847ba25684572674dacfbd4bcabee6c5d9a1fa948778ff34091c71c19250f\""
+    },
+    {
+      "name": "record_macos",
+      "version": "2.1.1",
+      "url": "https://pub.dev/api/archives/record_macos-2.1.1.tar.gz",
+      "sha256": "ced7495abf3d683e8a7dbe8fc96df8ea5722837a26f922b7cb7c5de11661bb46"
+    },
+    {
+      "name": "record_platform_interface",
+      "version": "2.1.0",
+      "url": "https://pub.dev/api/archives/record_platform_interface-2.1.0.tar.gz",
+      "sha256": "d94b37cadb8fe203e64b0e9893271c0b71b34f2550ee7fb0c6105d650e00c1f5"
+    },
+    {
+      "name": "record_use",
+      "version": "0.6.0",
+      "url": "https://pub.dev/api/archives/record_use-0.6.0.tar.gz",
+      "sha256": "\"2551bd8eecfe95d14ae75f6021ad0248be5c27f138c2ec12fcb52b500b3ba1ed\""
+    },
+    {
+      "name": "record_web",
+      "version": "2.1.3",
+      "url": "https://pub.dev/api/archives/record_web-2.1.3.tar.gz",
+      "sha256": "\"7f6950be87abacb05cf77eb6ca200b60f2c2a6af5d50236b5f4baf53f92e755e\""
+    },
+    {
+      "name": "record_windows",
+      "version": "2.3.0",
+      "url": "https://pub.dev/api/archives/record_windows-2.3.0.tar.gz",
+      "sha256": "\"8195489a47b5e8246985d6213ff65aae1b14e32a0ca45dc5f680e8d503296e1b\""
+    },
+    {
+      "name": "rive",
+      "version": "0.14.11",
+      "url": "https://pub.dev/api/archives/rive-0.14.11.tar.gz",
+      "sha256": "\"0319f216b753f5d8f3f624413cd5b5a18f6ed8f0a677f80d97b53ecd3d2080c3\""
+    },
+    {
+      "name": "rive_native",
+      "version": "0.1.11",
+      "url": "https://pub.dev/api/archives/rive_native-0.1.11.tar.gz",
+      "sha256": "f1ae8a9ec4dab6b803fed006745e55c7de6cd568bd30750d4a6770479b9f8294"
+    },
+    {
+      "name": "safe_local_storage",
+      "version": "2.0.6",
+      "url": "https://pub.dev/api/archives/safe_local_storage-2.0.6.tar.gz",
+      "sha256": "\"494b982d5edb71030650ea463d939670e91b232b588323dc75229d2c5f23e7b7\""
+    },
+    {
+      "name": "screen_brightness_android",
+      "version": "2.1.6",
+      "url": "https://pub.dev/api/archives/screen_brightness_android-2.1.6.tar.gz",
+      "sha256": "\"2008ad8e9527cc968f7a4de1ec58b476d495b3c612a149dbd6550c4f046da147\""
+    },
+    {
+      "name": "screen_brightness_ios",
+      "version": "2.1.4",
+      "url": "https://pub.dev/api/archives/screen_brightness_ios-2.1.4.tar.gz",
+      "sha256": "\"352d355e8523a186ba1e494b74218e5ca96e51975a0630b8ed89fbb7ff609762\""
+    },
+    {
+      "name": "screen_brightness_platform_interface",
+      "version": "2.1.2",
+      "url": "https://pub.dev/api/archives/screen_brightness_platform_interface-2.1.2.tar.gz",
+      "sha256": "\"2de60c0ba569b898950029cc1f7e9dd72bda44a22beb5054aac331cb6fce2ff2\""
+    },
+    {
+      "name": "screen_retriever",
+      "version": "0.2.2",
+      "url": "https://pub.dev/api/archives/screen_retriever-0.2.2.tar.gz",
+      "sha256": "ace919117a7520c13a50a6259e60c4a0d4cbe98809468792a91b5c5adada2aa6"
+    },
+    {
+      "name": "screen_retriever_linux",
+      "version": "0.2.2",
+      "url": "https://pub.dev/api/archives/screen_retriever_linux-0.2.2.tar.gz",
+      "sha256": "\"7b52006a5ceae1f3d5af7f77188c3290d6e7d8ded16d99809bea84967c65c257\""
+    },
+    {
+      "name": "screen_retriever_macos",
+      "version": "0.2.2",
+      "url": "https://pub.dev/api/archives/screen_retriever_macos-0.2.2.tar.gz",
+      "sha256": "a1489b99cce597c45a54b9aae1cd94c8d4705353b7e0bb2457a6e4de44e0ad8a"
+    },
+    {
+      "name": "screen_retriever_platform_interface",
+      "version": "0.2.2",
+      "url": "https://pub.dev/api/archives/screen_retriever_platform_interface-0.2.2.tar.gz",
+      "sha256": "\"94a5535277510a63184ca178ce12a1449bc0b38618879aa1c18bf57369c5064a\""
+    },
+    {
+      "name": "screen_retriever_windows",
+      "version": "0.2.2",
+      "url": "https://pub.dev/api/archives/screen_retriever_windows-0.2.2.tar.gz",
+      "sha256": "dafc6922b0bfbf1d48cf3ccbf519b4fff47bdcb820da1728ea6db675fecc9324"
+    },
+    {
+      "name": "screenshot",
+      "version": "3.0.0",
+      "url": "https://pub.dev/api/archives/screenshot-3.0.0.tar.gz",
+      "sha256": "\"63817697a7835e6ce82add4228e15d233b74d42975c143ad8cfe07009fab866b\""
+    },
+    {
+      "name": "scrollable_positioned_list",
+      "version": "0.3.8",
+      "url": "https://pub.dev/api/archives/scrollable_positioned_list-0.3.8.tar.gz",
+      "sha256": "\"1b54d5f1329a1e263269abc9e2543d90806131aa14fe7c6062a8054d57249287\""
+    },
+    {
+      "name": "sensors_plus",
+      "version": "7.1.0",
+      "url": "https://pub.dev/api/archives/sensors_plus-7.1.0.tar.gz",
+      "sha256": "\"31182c626623de79d3f7e1f9b43028f940821ee012c092f68f165fe55b867822\""
+    },
+    {
+      "name": "sensors_plus_platform_interface",
+      "version": "2.0.2",
+      "url": "https://pub.dev/api/archives/sensors_plus_platform_interface-2.0.2.tar.gz",
+      "sha256": "\"9e12a92569bf14ae04b2f086c3e087177a47e527b7666ae1bbe5f70f8450ab19\""
+    },
+    {
+      "name": "serial_csv",
+      "version": "0.5.2",
+      "url": "https://pub.dev/api/archives/serial_csv-0.5.2.tar.gz",
+      "sha256": "\"2d62bb70cb3ce7251383fc86ea9aae1298ab1e57af6ef4e93b6a9751c5c268dd\""
+    },
+    {
+      "name": "shadcn_ui",
+      "version": "0.57.1",
+      "url": "https://pub.dev/api/archives/shadcn_ui-0.57.1.tar.gz",
+      "sha256": "\"81fb82da0d56ae836dfec97b3c6a176513af24792c0e21438c16a5d1411ffd9b\""
+    },
+    {
+      "name": "share_plus",
+      "version": "13.3.1",
+      "url": "https://pub.dev/api/archives/share_plus-13.3.1.tar.gz",
+      "sha256": "db40767f130189d53f3ae8a6393c217ff4a492da1baff718a9873679c0c00224"
+    },
+    {
+      "name": "share_plus_platform_interface",
+      "version": "7.2.0",
+      "url": "https://pub.dev/api/archives/share_plus_platform_interface-7.2.0.tar.gz",
+      "sha256": "\"365ef7379fc22507256adda3385152942ffce08935452bc972c2e52a0bebae41\""
+    },
+    {
+      "name": "shared_preferences",
+      "version": "2.5.6",
+      "url": "https://pub.dev/api/archives/shared_preferences-2.5.6.tar.gz",
+      "sha256": "\"1e85e0dccf5b4a016077fea7dfbb4a7cb39c759ac1596fcf60c06deadb7da91f\""
+    },
+    {
+      "name": "shared_preferences_android",
+      "version": "2.4.28",
+      "url": "https://pub.dev/api/archives/shared_preferences_android-2.4.28.tar.gz",
+      "sha256": "\"1e12aafe408aa50da80edfd679a2a6bf63ba7ab37c7fa98286da459a757b3399\""
+    },
+    {
+      "name": "shared_preferences_foundation",
+      "version": "2.5.7",
+      "url": "https://pub.dev/api/archives/shared_preferences_foundation-2.5.7.tar.gz",
+      "sha256": "\"2ec3934efa51e46117f23031cc141b8fc878e8525b94ec1ea4f7f586cf1b47ea\""
+    },
+    {
+      "name": "shared_preferences_linux",
+      "version": "2.4.1",
+      "url": "https://pub.dev/api/archives/shared_preferences_linux-2.4.1.tar.gz",
+      "sha256": "\"580abfd40f415611503cae30adf626e6656dfb2f0cee8f465ece7b6defb40f2f\""
+    },
+    {
+      "name": "shared_preferences_platform_interface",
+      "version": "2.4.2",
+      "url": "https://pub.dev/api/archives/shared_preferences_platform_interface-2.4.2.tar.gz",
+      "sha256": "\"649dc798a33931919ea356c4305c2d1f81619ea6e92244070b520187b5140ef9\""
+    },
+    {
+      "name": "shared_preferences_web",
+      "version": "2.4.3",
+      "url": "https://pub.dev/api/archives/shared_preferences_web-2.4.3.tar.gz",
+      "sha256": "c49bd060261c9a3f0ff445892695d6212ff603ef3115edbb448509d407600019"
+    },
+    {
+      "name": "shared_preferences_windows",
+      "version": "2.4.1",
+      "url": "https://pub.dev/api/archives/shared_preferences_windows-2.4.1.tar.gz",
+      "sha256": "\"94ef0f72b2d71bc3e700e025db3710911bd51a71cefb65cc609dd0d9a982e3c1\""
+    },
+    {
+      "name": "shimmer",
+      "version": "4.0.0",
+      "url": "https://pub.dev/api/archives/shimmer-4.0.0.tar.gz",
+      "sha256": "\"61ef3b8de6bdb9f16db1bb78d502cb991a12b5223fd2c0b9114d41e782227b55\""
+    },
+    {
+      "name": "simple_sparse_list",
+      "version": "0.1.4",
+      "url": "https://pub.dev/api/archives/simple_sparse_list-0.1.4.tar.gz",
+      "sha256": "aa648fd240fa39b49dcd11c19c266990006006de6699a412de485695910fbc1f"
+    },
+    {
+      "name": "slang",
+      "version": "4.19.2",
+      "url": "https://pub.dev/api/archives/slang-4.19.2.tar.gz",
+      "sha256": "\"6091c2b4cd9f663080ede24fde6bcb9ee43f9fad1f9eaa66e2801eee47684e24\""
+    },
+    {
+      "name": "slang_flutter",
+      "version": "4.19.0",
+      "url": "https://pub.dev/api/archives/slang_flutter-4.19.0.tar.gz",
+      "sha256": "\"2348a39432c48d7c890a2a1e3409b9faae3e49f117fe56d390d4236de8d064f4\""
+    },
+    {
+      "name": "source_span",
+      "version": "1.10.2",
+      "url": "https://pub.dev/api/archives/source_span-1.10.2.tar.gz",
+      "sha256": "\"56a02f1f4cd1a2d96303c0144c93bd6d909eea6bee6bf5a0e0b685edbd4c47ab\""
+    },
+    {
+      "name": "stack_trace",
+      "version": "1.12.1",
+      "url": "https://pub.dev/api/archives/stack_trace-1.12.1.tar.gz",
+      "sha256": "\"8b27215b45d22309b5cddda1aa2b19bdfec9df0e765f2de506401c071d38d1b1\""
+    },
+    {
+      "name": "stream_channel",
+      "version": "2.1.4",
+      "url": "https://pub.dev/api/archives/stream_channel-2.1.4.tar.gz",
+      "sha256": "\"969e04c80b8bcdf826f8f16579c7b14d780458bd97f56d107d3950fdbeef059d\""
+    },
+    {
+      "name": "stream_transform",
+      "version": "2.1.2",
+      "url": "https://pub.dev/api/archives/stream_transform-2.1.2.tar.gz",
+      "sha256": "a00e5f18bffc764f923e7dec1038527f7fe7a1791361a7117f0358193f13d53a"
+    },
+    {
+      "name": "string_scanner",
+      "version": "1.4.1",
+      "url": "https://pub.dev/api/archives/string_scanner-1.4.1.tar.gz",
+      "sha256": "\"921cd31725b72fe181906c6a94d987c78e3b98c2e205b397ea399d4054872b43\""
+    },
+    {
+      "name": "sync_http",
+      "version": "0.3.1",
+      "url": "https://pub.dev/api/archives/sync_http-0.3.1.tar.gz",
+      "sha256": "\"7f0cd72eca000d2e026bcd6f990b81d0ca06022ef4e32fb257b30d3d1014a961\""
+    },
+    {
+      "name": "synchronized",
+      "version": "3.4.1+2",
+      "url": "https://pub.dev/api/archives/synchronized-3.4.1+2.tar.gz",
+      "sha256": "\"3a7b5d17422dd0f8d5c6c14feaa5a1c65638b9455f871a96f08437562c046931\""
+    },
+    {
+      "name": "term_glyph",
+      "version": "1.2.2",
+      "url": "https://pub.dev/api/archives/term_glyph-1.2.2.tar.gz",
+      "sha256": "\"7f554798625ea768a7518313e58f83891c7f5024f88e46e7182a4558850a4b8e\""
+    },
+    {
+      "name": "test_api",
+      "version": "0.7.12",
+      "url": "https://pub.dev/api/archives/test_api-0.7.12.tar.gz",
+      "sha256": "\"2a122cbe059f8b610d3a5415f42e255b6c17b1f21eee1d960f31080237fb4f11\""
+    },
+    {
+      "name": "theme_extensions_builder_annotation",
+      "version": "7.4.0",
+      "url": "https://pub.dev/api/archives/theme_extensions_builder_annotation-7.4.0.tar.gz",
+      "sha256": "\"9249af881cd892aeac002bb016628becac51f12439df9af2a23e3c516b0470f5\""
+    },
+    {
+      "name": "timezone",
+      "version": "0.11.2",
+      "url": "https://pub.dev/api/archives/timezone-0.11.2.tar.gz",
+      "sha256": "\"9f4e5a1a0e4fef7dd3424842c0575db01bfb7a11730e8d55753fcd5c5c98767b\""
+    },
+    {
+      "name": "torch_light",
+      "version": "2.0.0",
+      "url": "https://pub.dev/api/archives/torch_light-2.0.0.tar.gz",
+      "sha256": "\"6a2659cf413d11b838540d15f2a18ead0e7736250cecdacb153cff654beb5c4a\""
+    },
+    {
+      "name": "tuple",
+      "version": "2.0.2",
+      "url": "https://pub.dev/api/archives/tuple-2.0.2.tar.gz",
+      "sha256": "a97ce2013f240b2f3807bcbaf218765b6f301c3eff91092bcfa23a039e7dd151"
+    },
+    {
+      "name": "two_dimensional_scrollables",
+      "version": "0.5.5",
+      "url": "https://pub.dev/api/archives/two_dimensional_scrollables-0.5.5.tar.gz",
+      "sha256": "\"27ab607d5900b9907308367c76a62467c88b3ede3017fcbece3a2419dc51c3de\""
+    },
+    {
+      "name": "typed_data",
+      "version": "1.4.0",
+      "url": "https://pub.dev/api/archives/typed_data-1.4.0.tar.gz",
+      "sha256": "f9049c039ebfeb4cf7a7104a675823cd72dba8297f264b6637062516699fa006"
+    },
+    {
+      "name": "unicode",
+      "version": "1.1.9",
+      "url": "https://pub.dev/api/archives/unicode-1.1.9.tar.gz",
+      "sha256": "a6f7bcfc8ea1d5ce1f6c0b1c39117a9919f4953edd9fd7a64090a9796c499b57"
+    },
+    {
+      "name": "universal_image",
+      "version": "1.0.12",
+      "url": "https://pub.dev/api/archives/universal_image-1.0.12.tar.gz",
+      "sha256": "\"2eae13df84a47960cc4148fec88f09031ea64cbf667b4131ff2c907dd7b7c6d1\""
+    },
+    {
+      "name": "universal_platform",
+      "version": "1.1.0",
+      "url": "https://pub.dev/api/archives/universal_platform-1.1.0.tar.gz",
+      "sha256": "\"64e16458a0ea9b99260ceb5467a214c1f298d647c659af1bff6d3bf82536b1ec\""
+    },
+    {
+      "name": "upower",
+      "version": "0.7.0",
+      "url": "https://pub.dev/api/archives/upower-0.7.0.tar.gz",
+      "sha256": "cf042403154751180affa1d15614db7fa50234bc2373cd21c3db666c38543ebf"
+    },
+    {
+      "name": "uri_parser",
+      "version": "3.0.2",
+      "url": "https://pub.dev/api/archives/uri_parser-3.0.2.tar.gz",
+      "sha256": "\"051c62e5f693de98ca9f130ee707f8916e2266945565926be3ff20659f7853ce\""
+    },
+    {
+      "name": "url_launcher",
+      "version": "6.3.2",
+      "url": "https://pub.dev/api/archives/url_launcher-6.3.2.tar.gz",
+      "sha256": "f6a7e5c4835bb4e3026a04793a4199ca2d14c739ec378fdfe23fc8075d0439f8"
+    },
+    {
+      "name": "url_launcher_android",
+      "version": "6.3.33",
+      "url": "https://pub.dev/api/archives/url_launcher_android-6.3.33.tar.gz",
+      "sha256": "\"611e87fb320b70d1dd721dc46af89c98aceccea9b31fde49e084591414e0c610\""
+    },
+    {
+      "name": "url_launcher_ios",
+      "version": "6.4.2",
+      "url": "https://pub.dev/api/archives/url_launcher_ios-6.4.2.tar.gz",
+      "sha256": "\"8faa1aab294f1ab4040b43660c887b0418d5fa4f0cffef76a484e6aa1092eb4a\""
+    },
+    {
+      "name": "url_launcher_linux",
+      "version": "3.2.3",
+      "url": "https://pub.dev/api/archives/url_launcher_linux-3.2.3.tar.gz",
+      "sha256": "\"10f86fef4c2c43563fa6c211ff9cf757adf4d3ab762c56bd430664a947d70cd0\""
+    },
+    {
+      "name": "url_launcher_macos",
+      "version": "3.2.6",
+      "url": "https://pub.dev/api/archives/url_launcher_macos-3.2.6.tar.gz",
+      "sha256": "\"5e835a3b869c2d70325349c81c5a45c28e20791265b67b2669da6b08c5cd5201\""
+    },
+    {
+      "name": "url_launcher_platform_interface",
+      "version": "2.3.2",
+      "url": "https://pub.dev/api/archives/url_launcher_platform_interface-2.3.2.tar.gz",
+      "sha256": "\"552f8a1e663569be95a8190206a38187b531910283c3e982193e4f2733f01029\""
+    },
+    {
+      "name": "url_launcher_web",
+      "version": "2.4.3",
+      "url": "https://pub.dev/api/archives/url_launcher_web-2.4.3.tar.gz",
+      "sha256": "\"85c81589622fbc87c1c683aaea164d3604a7777495a79d91e39ffcdec39ddb34\""
+    },
+    {
+      "name": "url_launcher_windows",
+      "version": "3.1.6",
+      "url": "https://pub.dev/api/archives/url_launcher_windows-3.1.6.tar.gz",
+      "sha256": "\"6c5ad3f22cd4c38e089b81963b3cd7bb83b111b2df5dce008bb066162f42e429\""
+    },
+    {
+      "name": "uuid",
+      "version": "4.6.0",
+      "url": "https://pub.dev/api/archives/uuid-4.6.0.tar.gz",
+      "sha256": "\"9b129329f58692f6e6578329498a8fe9fbe98f090beb764ffbb8ee2eadd01dcd\""
+    },
+    {
+      "name": "vector_graphics",
+      "version": "1.2.3",
+      "url": "https://pub.dev/api/archives/vector_graphics-1.2.3.tar.gz",
+      "sha256": "\"9d0e3b9cb16542ad660daee871e726a10d13a93b7b5391677c3160e8f5e83935\""
+    },
+    {
+      "name": "vector_graphics_codec",
+      "version": "1.1.13",
+      "url": "https://pub.dev/api/archives/vector_graphics_codec-1.1.13.tar.gz",
+      "sha256": "\"99fd9fbd34d9f9a32efd7b6a6aae14125d8237b10403b422a6a6dfeac2806146\""
+    },
+    {
+      "name": "vector_graphics_compiler",
+      "version": "1.3.0",
+      "url": "https://pub.dev/api/archives/vector_graphics_compiler-1.3.0.tar.gz",
+      "sha256": "\"4dca4feb77dc3ec7f6e27e49c53241eb8217f55e4f9b12599a27f8903bca5682\""
+    },
+    {
+      "name": "vector_math",
+      "version": "2.4.3",
+      "url": "https://pub.dev/api/archives/vector_math-2.4.3.tar.gz",
+      "sha256": "\"92b9910f66ed1057fd4da7b040ae7c74cafacf885bdc81be496928d5049b032d\""
+    },
+    {
+      "name": "vm_service",
+      "version": "15.3.0",
+      "url": "https://pub.dev/api/archives/vm_service-15.3.0.tar.gz",
+      "sha256": "\"5f37239c4851efcef929cea7824e76df7f2f0970aef85d66bbc430afa40e72f0\""
+    },
+    {
+      "name": "wakelock_plus",
+      "version": "1.8.0",
+      "url": "https://pub.dev/api/archives/wakelock_plus-1.8.0.tar.gz",
+      "sha256": "\"22b3e7e937721de70e63c85e7139f4ac781dc22863b9262431a53ac030eb074b\""
+    },
+    {
+      "name": "wakelock_plus_platform_interface",
+      "version": "1.7.0",
+      "url": "https://pub.dev/api/archives/wakelock_plus_platform_interface-1.7.0.tar.gz",
+      "sha256": "\"764c25504562abc8ac3406f5d175f126b276e6ba916c7c2675690b73368ca384\""
+    },
+    {
+      "name": "watcher",
+      "version": "1.2.1",
+      "url": "https://pub.dev/api/archives/watcher-1.2.1.tar.gz",
+      "sha256": "\"1398c9f081a753f9226febe8900fce8f7d0a67163334e1c94a2438339d79d635\""
+    },
+    {
+      "name": "web",
+      "version": "1.1.1",
+      "url": "https://pub.dev/api/archives/web-1.1.1.tar.gz",
+      "sha256": "\"868d88a33d8a87b18ffc05f9f030ba328ffefba92d6c127917a2ba740f9cfe4a\""
+    },
+    {
+      "name": "web_socket",
+      "version": "1.0.1",
+      "url": "https://pub.dev/api/archives/web_socket-1.0.1.tar.gz",
+      "sha256": "\"34d64019aa8e36bf9842ac014bb5d2f5586ca73df5e4d9bf5c936975cae6982c\""
+    },
+    {
+      "name": "web_socket_channel",
+      "version": "3.0.3",
+      "url": "https://pub.dev/api/archives/web_socket_channel-3.0.3.tar.gz",
+      "sha256": "d645757fb0f4773d602444000a8131ff5d48c9e47adfe9772652dd1a4f2d45c8"
+    },
+    {
+      "name": "webdriver",
+      "version": "3.1.0",
+      "url": "https://pub.dev/api/archives/webdriver-3.1.0.tar.gz",
+      "sha256": "\"2f3a14ca026957870cfd9c635b83507e0e51d8091568e90129fbf805aba7cade\""
+    },
+    {
+      "name": "webview_flutter",
+      "version": "4.13.1",
+      "url": "https://pub.dev/api/archives/webview_flutter-4.13.1.tar.gz",
+      "sha256": "a3da219916aba44947d3a5478b1927876a09781174b5a2b67fa5be0555154bf9"
+    },
+    {
+      "name": "webview_flutter_android",
+      "version": "4.11.0",
+      "url": "https://pub.dev/api/archives/webview_flutter_android-4.11.0.tar.gz",
+      "sha256": "f560f57d0f529c1dcdaf4edc3a3217b099560622f9f4a10b6bdbb566553c61ea"
+    },
+    {
+      "name": "webview_flutter_platform_interface",
+      "version": "2.14.0",
+      "url": "https://pub.dev/api/archives/webview_flutter_platform_interface-2.14.0.tar.gz",
+      "sha256": "\"63d26ee3aca7256a83ccb576a50272edd7cfc80573a4305caa98985feb493ee0\""
+    },
+    {
+      "name": "webview_flutter_web",
+      "version": "0.2.3+4",
+      "url": "https://pub.dev/api/archives/webview_flutter_web-0.2.3+4.tar.gz",
+      "sha256": "\"18a7ccc1c31dd9a5c759a1b7217a2a1e04bd8f65712714a4070bfac19a23ca9e\""
+    },
+    {
+      "name": "webview_flutter_wkwebview",
+      "version": "3.24.5",
+      "url": "https://pub.dev/api/archives/webview_flutter_wkwebview-3.24.5.tar.gz",
+      "sha256": "a68868ac4828a5f012bf81e8bd25d879f3cec5bd5301575466caafbf9a320a65"
+    },
+    {
+      "name": "win32",
+      "version": "6.4.0",
+      "url": "https://pub.dev/api/archives/win32-6.4.0.tar.gz",
+      "sha256": "a0b93865d5644f11cf6a8c3f6db909f1ec168958b5805f6cc684adea957cd63d"
+    },
+    {
+      "name": "win32_registry",
+      "version": "3.0.3",
+      "url": "https://pub.dev/api/archives/win32_registry-3.0.3.tar.gz",
+      "sha256": "\"73b1d78920a9d6e03f8b4e43e612b87bf3152a0e5c5e5150267762b7c4116904\""
+    },
+    {
+      "name": "window_manager",
+      "version": "0.5.2",
+      "url": "https://pub.dev/api/archives/window_manager-0.5.2.tar.gz",
+      "sha256": "\"05c231fd7b23d2380f14c5cc10b7b93d60d4fa4a2fb4e0f032de27e44b5560e9\""
+    },
+    {
+      "name": "windows_file_picker",
+      "version": "2.0.1",
+      "url": "https://pub.dev/api/archives/windows_file_picker-2.0.1.tar.gz",
+      "sha256": "\"18452aa293de3b6961c6d05b0e71b4be7bb90c67635abdd3aa5c4e75dd875072\""
+    },
+    {
+      "name": "wkt_parser",
+      "version": "2.0.0",
+      "url": "https://pub.dev/api/archives/wkt_parser-2.0.0.tar.gz",
+      "sha256": "\"8a555fc60de3116c00aad67891bcab20f81a958e4219cc106e3c037aa3937f13\""
+    },
+    {
+      "name": "xdg_directories",
+      "version": "1.1.0",
+      "url": "https://pub.dev/api/archives/xdg_directories-1.1.0.tar.gz",
+      "sha256": "\"7a3f37b05d989967cdddcbb571f1ea834867ae2faa29725fd085180e0883aa15\""
+    },
+    {
+      "name": "xml",
+      "version": "7.0.1",
+      "url": "https://pub.dev/api/archives/xml-7.0.1.tar.gz",
+      "sha256": "\"67f0aff7be013d107995e9b75bf4e7f2c3ef2dfdb2c8e68024bba0a7fd5756a4\""
+    },
+    {
+      "name": "yaml",
+      "version": "3.1.4",
+      "url": "https://pub.dev/api/archives/yaml-3.1.4.tar.gz",
+      "sha256": "f67cdd8e07d3c6329146aaef1ba043542b3134c12489f553ca9a7435d1068aea"
+    }
+  ],
+  "git": [
+    {
+      "name": "flutter_code_editor",
+      "url": "https://github.com/flet-dev/flutter-code-editor",
+      "commit": "789ce786a7fd64ffd5d180d5dceb78166e2178d8",
+      "path": "."
+    },
+    {
+      "name": "flutter_colorpicker",
+      "url": "https://github.com/flet-dev/flutter_colorpicker",
+      "commit": "2696164b1c96048754d6c26741f8d897525a09c1",
+      "path": "."
+    }
+  ],
+  "path": [
+    {
+      "name": "flet",
+      "path": "../packages/flet"
+    },
+    {
+      "name": "flet_ads",
+      "path": "../sdk/python/packages/flet-ads/src/flutter/flet_ads"
+    },
+    {
+      "name": "flet_audio",
+      "path": "../sdk/python/packages/flet-audio/src/flutter/flet_audio"
+    },
+    {
+      "name": "flet_audio_recorder",
+      "path": "../sdk/python/packages/flet-audio-recorder/src/flutter/flet_audio_recorder"
+    },
+    {
+      "name": "flet_camera",
+      "path": "../sdk/python/packages/flet-camera/src/flutter/flet_camera"
+    },
+    {
+      "name": "flet_charts",
+      "path": "../sdk/python/packages/flet-charts/src/flutter/flet_charts"
+    },
+    {
+      "name": "flet_code_editor",
+      "path": "../sdk/python/packages/flet-code-editor/src/flutter/flet_code_editor"
+    },
+    {
+      "name": "flet_color_pickers",
+      "path": "../sdk/python/packages/flet-color-pickers/src/flutter/flet_color_pickers"
+    },
+    {
+      "name": "flet_datatable2",
+      "path": "../sdk/python/packages/flet-datatable2/src/flutter/flet_datatable2"
+    },
+    {
+      "name": "flet_flashlight",
+      "path": "../sdk/python/packages/flet-flashlight/src/flutter/flet_flashlight"
+    },
+    {
+      "name": "flet_geolocator",
+      "path": "../sdk/python/packages/flet-geolocator/src/flutter/flet_geolocator"
+    },
+    {
+      "name": "flet_integration_test",
+      "path": "../packages/flet_integration_test"
+    },
+    {
+      "name": "flet_local_auth",
+      "path": "../sdk/python/packages/flet-local-auth/src/flutter/flet_local_auth"
+    },
+    {
+      "name": "flet_lottie",
+      "path": "../sdk/python/packages/flet-lottie/src/flutter/flet_lottie"
+    },
+    {
+      "name": "flet_map",
+      "path": "../sdk/python/packages/flet-map/src/flutter/flet_map"
+    },
+    {
+      "name": "flet_notifications",
+      "path": "../sdk/python/packages/flet-notifications/src/flutter/flet_notifications"
+    },
+    {
+      "name": "flet_permission_handler",
+      "path": "../sdk/python/packages/flet-permission-handler/src/flutter/flet_permission_handler"
+    },
+    {
+      "name": "flet_rive",
+      "path": "../sdk/python/packages/flet-rive/src/flutter/flet_rive"
+    },
+    {
+      "name": "flet_secure_storage",
+      "path": "../sdk/python/packages/flet-secure-storage/src/flutter/flet_secure_storage"
+    },
+    {
+      "name": "flet_shadcn_ui",
+      "path": "../sdk/python/packages/flet-shadcn-ui/src/flutter/flet_shadcn_ui"
+    },
+    {
+      "name": "flet_spinkit",
+      "path": "../sdk/python/packages/flet-spinkit/src/flutter/flet_spinkit"
+    },
+    {
+      "name": "flet_video",
+      "path": "../sdk/python/packages/flet-video/src/flutter/flet_video"
+    },
+    {
+      "name": "flet_webview",
+      "path": "../sdk/python/packages/flet-webview/src/flutter/flet_webview"
+    }
+  ],
+  "sdk": [
+    "flutter",
+    "flutter_driver",
+    "flutter_localizations",
+    "flutter_test",
+    "flutter_web_plugins",
+    "fuchsia_remote_debug_protocol",
+    "integration_test",
+    "sky_engine"
+  ]
+}
