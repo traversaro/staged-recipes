@@ -1,0 +1,35 @@
+name: Flet Web packaging experiment
+
+on:
+  push:
+    branches:
+      - flet-web-packaging-study
+    paths:
+      - 'recipes/flet-web/**'
+      - '.github/workflows/flet-web-experiment.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-name: build
+          create-args: >-
+            rattler-build
+            python
+            -c conda-forge
+      - name: Build and test noarch package
+        shell: bash -el {0}
+        run: |
+          rattler-build build -r recipes/flet-web/recipe.yaml -m recipes/flet-web/local-variants.yaml -c conda-forge --output-dir output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: experimental-flet-web-conda
+          path: output/noarch/*.conda
+          if-no-files-found: error
