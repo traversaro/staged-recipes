@@ -15,6 +15,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: mamba-org/setup-micromamba@v2
@@ -28,6 +29,14 @@ jobs:
         shell: bash -el {0}
         run: |
           rattler-build build -r recipes/flet-web/recipe.yaml -m recipes/flet-web/local-variants.yaml -c conda-forge --output-dir output
+      - name: Exercise existing conda-forge CLI with new package
+        shell: bash -el {0}
+        run: |
+          micromamba create -y -n integration -c "file://$PWD/output" -c conda-forge python=3.13 flet-cli=1.1.4 flet-web=1.1.4 pip
+          micromamba run -n integration python -m pip check
+          micromamba run -n integration flet --version
+          micromamba run -n integration python recipes/flet-web/smoke_web.py
+          micromamba run -n integration python recipes/flet-web/smoke_cli.py
       - uses: actions/upload-artifact@v4
         with:
           name: experimental-flet-web-conda
