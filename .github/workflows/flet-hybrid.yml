@@ -1,0 +1,69 @@
+name: Flet hybrid source frontend package
+
+on:
+  push:
+    branches:
+      - flet-web-packaging-study
+    paths:
+      - '.github/workflows/flet-hybrid.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  hybrid:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve successful source frontend build
+        uses: actions/download-artifact@v4
+        with:
+          name: source-built-flet-frontend
+          run-id: 49491707635
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/frontend-artifact
+      - uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-name: build
+          create-args: >-
+            rattler-build
+            python
+            -c conda-forge
+      - name: Build noarch package using source-built frontend and pinned Pyodide
+        shell: bash -el {0}
+        run: |
+          mkdir -p "$RUNNER_TEMP/compiled-web" "$RUNNER_TEMP/hybrid-recipe"
+          tar -xzf "$RUNNER_TEMP/frontend-artifact/source-built-flet-web.tar.gz" -C "$RUNNER_TEMP/compiled-web"
+          cp recipes/flet-web/{recipe.yaml,local-variants.yaml,prepare_assets.py,smoke_web.py} "$RUNNER_TEMP/hybrid-recipe/"
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          p = Path(os.environ['RUNNER_TEMP']) / 'hybrid-recipe/recipe.yaml'
+          s = p.read_text()
+          s = s.replace('\nbuild:\n', '  - path: ../compiled-web\n    target_directory: compiled-web\n\nbuild:\n')
+          s = s.replace('  number: 0\n','  number: 1\n')
+          p.write_text(s)
+          PY
+          rattler-build build -r "$RUNNER_TEMP/hybrid-recipe/recipe.yaml" -m "$RUNNER_TEMP/hybrid-recipe/local-variants.yaml" -c conda-forge --output-dir "$PWD/hybrid-output"
+      - name: Verify CLI and browser using hybrid conda package
+        shell: bash -el {0}
+        run: |
+          micromamba create -y -n hybrid -c "file://$PWD/hybrid-output" -c conda-forge python=3.13 flet-cli=1.1.4 flet-web=1.1.4 pip playwright-python
+          micromamba run -n hybrid python -m pip check
+          micromamba run -n hybrid python recipes/flet-web/smoke_web.py
+          micromamba run -n hybrid python recipes/flet-web/smoke_cli.py
+          micromamba run -n hybrid python -m playwright install --with-deps chromium
+          micromamba run -n hybrid python recipes/flet-web/browser_smoke.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-flet-web-conda
+          path: hybrid-output/noarch/*.conda
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-browser-render
+          path: browser-test.png
+          if-no-files-found: error
