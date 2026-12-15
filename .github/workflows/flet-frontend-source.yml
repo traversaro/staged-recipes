@@ -1,0 +1,63 @@
+name: Flet source frontend experiment
+
+on:
+  push:
+    branches:
+      - flet-web-packaging-study
+    paths:
+      - '.github/workflows/flet-frontend-source.yml'
+      - 'recipes/flet-web/pub-source-manifest.json'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: flet-dev/flet
+          ref: v1.1.4
+          path: upstream
+          persist-credentials: false
+      - name: Bootstrap exact upstream SDK (not a conda-forge source build of Flutter)
+        uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2
+        with:
+          flutter-version: '3.47.9'
+          channel: stable
+          cache: false
+      - name: Compile Flet browser client from tagged Dart sources
+        working-directory: upstream/client
+        run: |
+          flutter --version
+          flutter config --no-analytics
+          flutter precache --web
+          flutter pub get --enforce-lockfile
+          flutter pub get --offline --enforce-lockfile
+          flutter build web --wasm --no-pub
+          git diff --exit-code -- pubspec.lock
+      - name: Apply upstream font-manifest optimization
+        run: |
+          python - <<'PY'
+          import runpy
+          from pathlib import Path
+          f = runpy.run_path('upstream/sdk/python/packages/flet-cli/src/flet_cli/utils/web_fonts.py')
+          print(f['defer_web_fonts'](Path('upstream/client/build/web')))
+          PY
+          FLUTTER_JS_DIR="$(dirname "$(command -v flutter)")/cache/flutter_web_sdk/flutter_js"
+          cp "$FLUTTER_JS_DIR/flutter.js.map" upstream/client/build/web/
+          test -s upstream/client/build/web/main.dart.wasm
+          test -s upstream/client/build/web/main.dart.js
+          test -s upstream/client/build/web/assets/NOTICES
+          du -sh upstream/client/build/web
+      - name: Archive compiled frontend (dynamic web, excludes separately compiled Pyodide)
+        run: tar -czf source-built-flet-web.tar.gz -C upstream/client/build/web .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: source-built-flet-frontend
+          path: source-built-flet-web.tar.gz
+          if-no-files-found: error
