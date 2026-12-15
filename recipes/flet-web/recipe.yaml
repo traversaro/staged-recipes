@@ -1,0 +1,84 @@
+# EXPERIMENT: binary asset reuse requires explicit conda-forge approval.
+# Python server is built from sdist; browser assets come from the upstream wheel.
+schema_version: 1
+
+context:
+  version: "1.1.4"
+
+package:
+  name: flet-web
+  version: ${{ version }}
+
+source:
+  - url: https://pypi.org/packages/source/f/flet-web/flet_web-${{ version }}.tar.gz
+    sha256: 84c7d436ef1619046762cea26bd319281e0ba3155f288ba82464857546225dda
+  - url: https://files.pythonhosted.org/packages/0f/d7/ccb015c8aaaa17026328629735fc49ffa6b12ac8fe025e6b109c4d250d96/flet_web-1.1.4-py3-none-any.whl
+    sha256: 028eaea32478505aadcad313007631814bab28506f81d76206f3dc69f99827e8
+    file_name: upstream-web.whl
+  - url: https://raw.githubusercontent.com/flet-dev/flet/v${{ version }}/LICENSE
+    sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+    file_name: LICENSE-flet
+  - url: https://raw.githubusercontent.com/pyodide/pyodide/314.0.7/LICENSE
+    sha256: 1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5
+    file_name: LICENSE-pyodide
+  - url: https://raw.githubusercontent.com/python/cpython/v3.14.2/LICENSE
+    sha256: b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231
+    file_name: LICENSE-cpython
+
+build:
+  number: 0
+  noarch: python
+  script:
+    - if: unix
+      then: ${{ PYTHON }} "$RECIPE_DIR/prepare_assets.py"
+      else: ${{ PYTHON }} "%RECIPE_DIR%\prepare_assets.py"
+    - ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
+
+requirements:
+  host:
+    - python ${{ python_min }}.*
+    - pip
+    - setuptools
+  run:
+    - python >=${{ python_min }}
+    - flet ==${{ version }}
+    - fastapi >=0.115.12
+    - websockets >=13.0
+    - uvicorn >=0.35.0
+    - uvicorn-standard >=0.35.0
+
+tests:
+  - python:
+      imports:
+        - flet_web
+        - flet_web.fastapi
+      pip_check: true
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
+  - script:
+      - python smoke_web.py
+    files:
+      recipe:
+        - smoke_web.py
+    requirements:
+      run:
+        - httpx
+        - python ${{ python_min }}.*
+
+about:
+  homepage: https://flet.dev
+  repository: https://github.com/flet-dev/flet
+  documentation: https://flet.dev/docs
+  summary: Flet web server and precompiled browser client (experimental)
+  # TODO: complete SPDX inventory of bundled Dart, JS, font and Pyodide assets.
+  license: Apache-2.0 AND MPL-2.0 AND PSF-2.0
+  license_file:
+    - LICENSE-flet
+    - LICENSE-pyodide
+    - LICENSE-cpython
+    - src/flet_web/web/assets/NOTICES
+
+extra:
+  recipe-maintainers:
+    - traversaro
