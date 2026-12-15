@@ -37,6 +37,20 @@ jobs:
           micromamba run -n integration flet --version
           micromamba run -n integration python recipes/flet-web/smoke_web.py
           micromamba run -n integration python recipes/flet-web/smoke_cli.py
+      - name: Install browser test tooling
+        shell: bash -el {0}
+        run: |
+          micromamba install -y -n integration -c conda-forge playwright-python
+          micromamba run -n integration python -m playwright install --with-deps chromium
+      - name: Render actual Flutter UI with external network blocked
+        shell: bash -el {0}
+        run: micromamba run -n integration python recipes/flet-web/browser_smoke.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-render
+          path: browser-test.png
+          if-no-files-found: ignore
       - uses: actions/upload-artifact@v4
         with:
           name: experimental-flet-web-conda
