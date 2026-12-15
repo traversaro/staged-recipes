@@ -43,3 +43,17 @@ with tempfile.TemporaryDirectory() as tmp:
                 proc.wait(timeout=10)
             log.seek(0)
             print(log.read())
+
+    # Check static packaging separately from actually running browser Python.
+    # flet publish writes a browser-side dependency list; micropip may still
+    # need access to app wheels (including flet), even when no-cdn is set.
+    subprocess.run(
+        ["flet", "publish", "--no-cdn", "--python-version", "3.14", str(script)],
+        env=env, cwd=tmp, check=True, timeout=60)
+    dist = Path(tmp) / "dist"
+    for rel in ("app.tar.gz", "index.html", "pyodide/pyodide.mjs",
+                "pyodide/python_stdlib.zip", "main.dart.wasm"):
+        assert (dist / rel).stat().st_size > 0, rel
+    import json
+    assert json.loads((dist / "pyodide/package.json").read_text())["version"] == "314.0.7"
+    print("flet publish --no-cdn: static output and matching bundled Pyodide OK")
